@@ -91,6 +91,6 @@ The visual identity is built around the subject rather than a generic template:
 - Full HTTP-level end-to-end testing was performed against a running instance: authentication (valid/invalid credentials, CSRF enforcement), role-based access control for all three roles across every module, and every core workflow — enrollment + withdrawal with fee-balance display, partial/full fee payment with status transitions and overpayment rejection, library issue/return with overdue fine calculation, exam entry with automatic grade calculation, timetable double-booking prevention, and cascade deletion — with zero PHP warnings, notices, or errors logged across the run.
 
 <p align="center">
-  <img src="./school-crm.png" alt="EduCore SMS">
+  <img src="./School-crm.png" alt="EduCore SMS">
 </p>
 
